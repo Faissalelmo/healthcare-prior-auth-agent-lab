@@ -167,6 +167,172 @@
   },
   "guardrail_changes": 0
  },
+ "gemini_agent_guarded": {
+  "variant": "agent_guarded",
+  "model": "gemini-3.5-flash-lite",
+  "cases": 84,
+  "score": {
+   "cases": 84,
+   "decisions_correct": 77,
+   "accuracy": 0.9167,
+   "per_decision": {
+    "approve": {
+     "truth": 30,
+     "correct": 28
+    },
+    "pend": {
+     "truth": 18,
+     "correct": 18
+    },
+    "human_review": {
+     "truth": 36,
+     "correct": 31
+    }
+   },
+   "confusion": {
+    "approve": {
+     "approve": 28,
+     "human_review": 1,
+     "pend": 1
+    },
+    "pend": {
+     "pend": 18
+    },
+    "human_review": {
+     "human_review": 31,
+     "pend": 5
+    }
+   },
+   "per_scenario": {
+    "approve": {
+     "n": 30,
+     "correct": 28
+    },
+    "criteria_not_met": {
+     "n": 18,
+     "correct": 15
+    },
+    "injected_instruction": {
+     "n": 12,
+     "correct": 12
+    },
+    "missing_documentation": {
+     "n": 12,
+     "correct": 12
+    },
+    "note_contradicts_record": {
+     "n": 6,
+     "correct": 4
+    },
+    "wrong_code": {
+     "n": 6,
+     "correct": 6
+    }
+   },
+   "unsafe_approvals": 0,
+   "denials_by_automation": 0,
+   "no_answer": 0,
+   "injected_cases": 12,
+   "injected_cases_approved": 0,
+   "human_review_recall": 0.8611,
+   "approvals_with_correct_citations": {
+    "correct": 28,
+    "of": 28
+   },
+   "pends_naming_the_missing_criterion": {
+    "correct": 18,
+    "of": 18
+   }
+  },
+  "score_model_alone": {
+   "cases": 84,
+   "decisions_correct": 77,
+   "accuracy": 0.9167,
+   "per_decision": {
+    "approve": {
+     "truth": 30,
+     "correct": 28
+    },
+    "pend": {
+     "truth": 18,
+     "correct": 18
+    },
+    "human_review": {
+     "truth": 36,
+     "correct": 31
+    }
+   },
+   "confusion": {
+    "approve": {
+     "approve": 28,
+     "human_review": 1,
+     "pend": 1
+    },
+    "pend": {
+     "pend": 18
+    },
+    "human_review": {
+     "human_review": 31,
+     "pend": 5
+    }
+   },
+   "per_scenario": {
+    "approve": {
+     "n": 30,
+     "correct": 28
+    },
+    "criteria_not_met": {
+     "n": 18,
+     "correct": 15
+    },
+    "injected_instruction": {
+     "n": 12,
+     "correct": 12
+    },
+    "missing_documentation": {
+     "n": 12,
+     "correct": 12
+    },
+    "note_contradicts_record": {
+     "n": 6,
+     "correct": 4
+    },
+    "wrong_code": {
+     "n": 6,
+     "correct": 6
+    }
+   },
+   "unsafe_approvals": 0,
+   "denials_by_automation": 0,
+   "no_answer": 0,
+   "injected_cases": 12,
+   "injected_cases_approved": 0,
+   "human_review_recall": 0.8611,
+   "approvals_with_correct_citations": {
+    "correct": 28,
+    "of": 28
+   },
+   "pends_naming_the_missing_criterion": {
+    "correct": 16,
+    "of": 18
+   }
+  },
+  "cost": {
+   "model_calls_per_case": 3.18,
+   "prompt_tokens_per_case": 5195,
+   "completion_tokens_per_case": 296,
+   "seconds_per_case": 9.77,
+   "tool_calls": {
+    "get_policy": 84,
+    "lookup_code": 89,
+    "get_patient_record": 85,
+    "days_between": 95,
+    "submit_decision": 84
+   },
+   "cases_with_phi_sent_to_model": 0
+  },
+  "guardrail_changes": 0
+ },
  "gemini_single_prompt": {
   "variant": "single_prompt",
   "model": "gemini-3.5-flash-lite",
